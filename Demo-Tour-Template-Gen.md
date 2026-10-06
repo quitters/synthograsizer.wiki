@@ -2,9 +2,9 @@
 
 Turn an idea, a story or a reference image into a template, remix an existing one, or generate a live p5.js sketch.
 
-<!-- VIDEO: drag sections/template-gen.mp4 here in the wiki editor -->
+https://github.com/user-attachments/assets/3347db87-8169-49df-82e6-fa83d827158f
 
-**Video:** [Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/template-gen.mp4) (9.3 MB, 1080p, captions burned in).
+*[Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/template-gen.mp4) (9.3 MB, 1080p, captions burned in).*
 
 **Length:** 2:52, 5 chapters. A dated snapshot: where the app and this video disagree, the app is right.
 

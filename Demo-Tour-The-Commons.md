@@ -2,9 +2,9 @@
 
 A shared canvas: the host's desk, the wall, and a guest's phone, then a piece generated from a prompt.
 
-<!-- VIDEO: drag sections/commons.mp4 here in the wiki editor -->
+https://github.com/user-attachments/assets/f38b5a8b-0819-4f00-a1e7-2e03f3ee0ac0
 
-**Video:** [Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/commons.mp4) (2.8 MB, 1080p, captions burned in).
+*[Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/commons.mp4) (2.8 MB, 1080p, captions burned in).*
 
 **Length:** 0:33, 1 chapter. A dated snapshot: where the app and this video disagree, the app is right.
 

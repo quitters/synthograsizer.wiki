@@ -2,9 +2,9 @@
 
 Build an agent from a description, then put a team of them in a session and steer the conversation.
 
-<!-- VIDEO: drag sections/agents.mp4 here in the wiki editor -->
+https://github.com/user-attachments/assets/1fdc15de-c0ba-4d97-a9ae-66676590084b
 
-**Video:** [Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/agents.mp4) (5.0 MB, 1080p, captions burned in).
+*[Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/agents.mp4) (5.0 MB, 1080p, captions burned in).*
 
 **Length:** 0:59, 2 chapters. A dated snapshot: where the app and this video disagree, the app is right.
 

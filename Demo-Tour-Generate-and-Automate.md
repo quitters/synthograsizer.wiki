@@ -2,9 +2,9 @@
 
 Style transfer, image and video batches, and a chained workflow.
 
-<!-- VIDEO: drag sections/generate-automate.mp4 here in the wiki editor -->
+https://github.com/user-attachments/assets/ce47cb58-be5b-4b47-b356-82fbeef07b69
 
-**Video:** [Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/generate-automate.mp4) (9.2 MB, 1080p, captions burned in).
+*[Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/generate-automate.mp4) (9.2 MB, 1080p, captions burned in).*
 
 **Length:** 2:20, 4 chapters. A dated snapshot: where the app and this video disagree, the app is right.
 

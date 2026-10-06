@@ -2,9 +2,9 @@
 
 The glitch-art studio: effects, an effect confined to a drawn selection, before and after, and focus mode.
 
-<!-- VIDEO: drag sections/glitcher.mp4 here in the wiki editor -->
+https://github.com/user-attachments/assets/aa22e3ec-b4e0-4603-bf4e-92bd939f26f4
 
-**Video:** [Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/glitcher.mp4) (2.8 MB, 1080p, captions burned in).
+*[Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/glitcher.mp4) (2.8 MB, 1080p, captions burned in).*
 
 **Length:** 0:39, 1 chapter. A dated snapshot: where the app and this video disagree, the app is right.
 

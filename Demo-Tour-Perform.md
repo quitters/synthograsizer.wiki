@@ -2,9 +2,9 @@
 
 The prompt playground: knobs, the D-pad and the template library, plus batch prompt export.
 
-<!-- VIDEO: drag sections/perform.mp4 here in the wiki editor -->
+https://github.com/user-attachments/assets/7ddb98bf-0c58-4522-b044-31f4648c0728
 
-**Video:** [Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/perform.mp4) (3.5 MB, 1080p, captions burned in).
+*[Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/perform.mp4) (3.5 MB, 1080p, captions burned in).*
 
 **Length:** 0:52, 2 chapters. A dated snapshot: where the app and this video disagree, the app is right.
 

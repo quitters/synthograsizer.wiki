@@ -1,8 +1,8 @@
 A narrated, captioned tour of the suite, with one short video for each major section. It is a **dated snapshot**: where the app and the tour disagree, the app is right.
 
-<!-- VIDEO: drag sections/overview.mp4 here in the wiki editor -->
+https://github.com/user-attachments/assets/37d4e29a-4d5b-415a-987d-fececaf4986d
 
-**Video:** [Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/overview.mp4) (0.3 MB, 1080p, captions burned in).
+*[Download the video](https://raw.githubusercontent.com/wiki/quitters/synthograsizer/tour/overview.mp4) (0.3 MB, 1080p, captions burned in).*
 
 ## The sections
 
