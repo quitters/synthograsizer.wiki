@@ -7,4 +7,6 @@
 - [Glitcher](Demo-Tour-Glitcher)
 - [The Commons](Demo-Tour-The-Commons)
 
+**[Teamcrafter](Teamcrafter)**
+
 [Home](Home)
